@@ -1,3 +1,19 @@
+inetutils (2:2.7-2deepin1) unstable; urgency=medium
+
+  * Add patches from upstream to fix CVEs:
+    - CVE-2026-28372: telnetd privilege escalation via systemd service
+      credentials (upstream/0003)
+    - CVE-2026-32746: telnetd stack buffer overflow in SLC suboption
+      handler (upstream/0005)
+    - CVE-2026-32772: telnet environment variable leak to telnetd
+      (local/0007)
+  * Add security hardening patches:
+    - telnetd: add --accept-env option for environment control (upstream/0004)
+    - telnetd: prevent privilege escalation using --debug (local/0008)
+    - Fix typo in AUTHORS file (upstream/0006)
+
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 16 Apr 2026 23:10:00 +0800
+
 inetutils (2:2.7-2) unstable; urgency=medium
 
   * Fix remote authentication by-pass in telnetd.
